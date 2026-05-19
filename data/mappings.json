@@ -1,0 +1,178 @@
+[
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "HEIGHT_WEIGHT",
+    "ourTestCode": "HEIGHT_WEIGHT",
+    "gapType": "커버됨",
+    "message": "기본 신체계측으로 커버."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "BP",
+    "ourTestCode": "BP",
+    "gapType": "커버됨",
+    "message": "기본 패키지로 커버."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "VISION",
+    "ourTestCode": "VISION",
+    "gapType": "커버됨",
+    "message": "원거리 시력으로 커버. 학교 양식의 좌/우 표기 그대로 전사."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "HEARING",
+    "ourTestCode": "HEARING",
+    "gapType": "커버됨",
+    "message": "순음청력 선별 검사로 커버."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "URINE",
+    "ourTestCode": "URINE",
+    "gapType": "커버됨",
+    "message": "요시험지 검사로 커버."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "CBC",
+    "ourTestCode": "CBC",
+    "gapType": "커버됨",
+    "message": "CBC로 커버. 학교 양식의 항목명 매칭 확인."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "CHEST_XRAY",
+    "ourTestCode": "CHEST_XRAY",
+    "gapType": "커버됨",
+    "message": "흉부 PA로 커버. 영상 사본 동봉 가능."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "TB_IGRA",
+    "ourTestCode": "TB_IGRA",
+    "gapType": "커버됨",
+    "message": "QuantiFERON으로 커버. 본인 부담 항목."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "HEP_B_TITER",
+    "ourTestCode": "HEP_B_TITER",
+    "gapType": "커버됨",
+    "message": "Anti-HBs로 커버. 항원(HBsAg) 추가 권장."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "MMR_TITER",
+    "ourTestCode": "MMR_TITER",
+    "gapType": "커버됨",
+    "message": "MMR 항체 3종 패널로 커버."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "DENTAL",
+    "ourTestCode": "DENTAL",
+    "gapType": "커버됨",
+    "message": "당원 내 치과 미운영으로 발급 불가. 외부 치과 의뢰 안내."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "STOOL_OVA",
+    "ourTestCode": "STOOL_OVA",
+    "gapType": "커버됨",
+    "message": "외부 수탁검사로 진행. 검체 용기 사전 수령 안내."
+  },
+  {
+    "schoolId": "XLIS",
+    "requiredCode": "COLOR_VISION",
+    "ourTestCode": null,
+    "gapType": "우리불가",
+    "message": "당원 미제공 항목. 안과 의원에서 색각(이시하라) 별도 발급 권유."
+  },
+
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "HEIGHT_WEIGHT",
+    "ourTestCode": "HEIGHT_WEIGHT",
+    "gapType": "커버됨",
+    "message": "기본 신체계측으로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "BP",
+    "ourTestCode": "BP",
+    "gapType": "커버됨",
+    "message": "기본 패키지로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "VISION",
+    "ourTestCode": "VISION",
+    "gapType": "커버됨",
+    "message": "나안·교정 시력 모두 기재."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "HEARING",
+    "ourTestCode": "HEARING",
+    "gapType": "커버됨",
+    "message": "순음청력 선별 검사로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "URINE",
+    "ourTestCode": "URINE",
+    "gapType": "커버됨",
+    "message": "요시험지 검사로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "CBC",
+    "ourTestCode": "CBC",
+    "gapType": "커버됨",
+    "message": "CBC로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "CHEST_XRAY",
+    "ourTestCode": "CHEST_XRAY",
+    "gapType": "커버됨",
+    "message": "흉부 PA로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "TB_SKIN",
+    "ourTestCode": "TB_IGRA",
+    "gapType": "대체필요",
+    "message": "PPD 미수행 — IGRA(QuantiFERON) 결과로 대체. 학교 보건실 사전 확인 권장."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "HEP_B_TITER",
+    "ourTestCode": "HEP_B_TITER",
+    "gapType": "커버됨",
+    "message": "Anti-HBs로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "MMR_TITER",
+    "ourTestCode": "MMR_TITER",
+    "gapType": "커버됨",
+    "message": "MMR 3종 항체 패널로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "VARICELLA_TITER",
+    "ourTestCode": "VARICELLA_TITER",
+    "gapType": "커버됨",
+    "message": "VZV IgG로 커버."
+  },
+  {
+    "schoolId": "SEISEN",
+    "requiredCode": "SCOLIOSIS_CHECK",
+    "ourTestCode": null,
+    "gapType": "우리불가",
+    "message": "당원 미제공 항목. 정형외과 외래 의뢰 필요."
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "XLIS",
+    "name": "Xi'an Liangjiatan International School",
+    "country": "중국 (산시성 시안)",
+    "requiredTestCodes": [
+      "HEIGHT_WEIGHT",
+      "BP",
+      "VISION",
+      "HEARING",
+      "URINE",
+      "CBC",
+      "CHEST_XRAY",
+      "TB_IGRA",
+      "HEP_B_TITER",
+      "MMR_TITER",
+      "DENTAL",
+      "STOOL_OVA",
+      "COLOR_VISION"
+    ],
+    "schoolNotes": "중국 입국·전학 패키지. 흉부 X-ray 필수(15세 이상), 분변 기생충 검사는 중국 현지에서도 일부 학교가 요구. 색각 검사 별도 양식 있음."
+  },
+  {
+    "id": "SEISEN",
+    "name": "Seisen International School",
+    "country": "일본 (도쿄)",
+    "requiredTestCodes": [
+      "HEIGHT_WEIGHT",
+      "BP",
+      "VISION",
+      "HEARING",
+      "URINE",
+      "CBC",
+      "CHEST_XRAY",
+      "TB_SKIN",
+      "HEP_B_TITER",
+      "MMR_TITER",
+      "VARICELLA_TITER",
+      "SCOLIOSIS_CHECK"
+    ],
+    "schoolNotes": "일본 사립 국제학교 표준 양식. 결핵은 PPD를 명시하나 IGRA(QFT) 사본 첨부로 갈음 가능한 경우가 많음 — 학교 보건실 사전 확인 권장. 척추측만증 학년 검진 별도 요청 가능."
+  }
+]

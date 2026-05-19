@@ -1,0 +1,137 @@
+[
+  {
+    "code": "HEIGHT_WEIGHT",
+    "nameKo": "신장·체중 측정",
+    "category": "기본",
+    "status": "가능",
+    "note": "기본 신체계측. 영문 단위(cm/kg) 표기 가능.",
+    "copayNote": "기본 패키지 포함 — 별도 비용 없음",
+    "prepNote": "특별한 준비 없음"
+  },
+  {
+    "code": "BP",
+    "nameKo": "혈압 측정",
+    "category": "기본",
+    "status": "가능",
+    "note": "안정 후 측정. 결과 영문 표기 가능.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "검사 10분 전 안정"
+  },
+  {
+    "code": "VISION",
+    "nameKo": "시력 검사 (나안/교정)",
+    "category": "기본",
+    "status": "가능",
+    "note": "원거리 시력. 안경·렌즈 착용 시 휴대 권장.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "안경/렌즈 휴대"
+  },
+  {
+    "code": "HEARING",
+    "nameKo": "청력 검사 (순음청력)",
+    "category": "기본",
+    "status": "가능",
+    "note": "1000/4000Hz 선별 검사.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "감기·중이염 시 일정 조정 권유"
+  },
+  {
+    "code": "URINE",
+    "nameKo": "소변 검사 (요시험지)",
+    "category": "기본",
+    "status": "가능",
+    "note": "단백/당/잠혈 등 시험지 검사.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "검사 직전 배뇨 피하기"
+  },
+  {
+    "code": "CBC",
+    "nameKo": "혈액 일반 검사 (CBC)",
+    "category": "기본",
+    "status": "가능",
+    "note": "백혈구·적혈구·혈소판·헤모글로빈.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "공복 권장(혼합 패널 시)"
+  },
+  {
+    "code": "CHEST_XRAY",
+    "nameKo": "흉부 X-ray (PA)",
+    "category": "기본",
+    "status": "가능",
+    "note": "결핵 스크리닝 목적 포함.",
+    "copayNote": "기본 패키지 포함",
+    "prepNote": "금속 장신구·브래지어 제거"
+  },
+  {
+    "code": "TB_IGRA",
+    "nameKo": "결핵 IGRA (QuantiFERON)",
+    "category": "추가",
+    "status": "가능",
+    "note": "BCG 영향 없는 결핵 감염 검사. 결과 2~3일.",
+    "copayNote": "추가 항목 — 본인 부담(약 8만원 내외, 단가 확인 필요)",
+    "prepNote": "별도 준비 없음"
+  },
+  {
+    "code": "TB_SKIN",
+    "nameKo": "결핵 피부반응검사 (PPD/TST)",
+    "category": "추가",
+    "status": "불가",
+    "note": "튜베르쿨린 시약 미보유. 재방문 판독(48~72h) 운영 어려움. IGRA로 대체 권유.",
+    "copayNote": "수검 불가 — 비용 발생 없음",
+    "prepNote": "—"
+  },
+  {
+    "code": "HEP_B_TITER",
+    "nameKo": "B형 간염 항체 (Anti-HBs)",
+    "category": "추가",
+    "status": "가능",
+    "note": "항원(HBsAg) 동시 검사 가능.",
+    "copayNote": "추가 항목 — 본인 부담",
+    "prepNote": "별도 준비 없음"
+  },
+  {
+    "code": "HEP_A_TITER",
+    "nameKo": "A형 간염 항체 (Anti-HAV IgG)",
+    "category": "추가",
+    "status": "가능",
+    "note": "면역 확인용.",
+    "copayNote": "추가 항목 — 본인 부담",
+    "prepNote": "별도 준비 없음"
+  },
+  {
+    "code": "MMR_TITER",
+    "nameKo": "MMR 항체 (홍역·볼거리·풍진 IgG)",
+    "category": "추가",
+    "status": "가능",
+    "note": "3종 동시 패널. 학교 양식에 따라 개별 표기.",
+    "copayNote": "추가 항목 — 본인 부담",
+    "prepNote": "별도 준비 없음"
+  },
+  {
+    "code": "VARICELLA_TITER",
+    "nameKo": "수두 항체 (VZV IgG)",
+    "category": "추가",
+    "status": "가능",
+    "note": "면역 확인용. 접종 이력 별도 확인.",
+    "copayNote": "추가 항목 — 본인 부담",
+    "prepNote": "별도 준비 없음"
+  },
+  {
+    "code": "DENTAL",
+    "nameKo": "치과 구강 검진",
+    "category": "추가",
+    "status": "불가",
+    "note": "건진센터 내 치과 미운영. 외부 치과 별도 의뢰 필요.",
+    "copayNote": "수검 불가 — 외부 발급 비용은 별도",
+    "prepNote": "—"
+  },
+  {
+    "code": "STOOL_OVA",
+    "nameKo": "분변 기생충 검사 (Stool Ova & Parasite)",
+    "category": "추가",
+    "status": "조건부",
+    "note": "외부 수탁검사로 진행. 결과 회신 5~7영업일 소요. 사전 예약 후 검체 채취 안내 필요.",
+    "copayNote": "추가 항목 — 본인 부담(수탁가)",
+    "prepNote": "검체 용기 사전 수령 후 자가 채취"
+  }
+]

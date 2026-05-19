@@ -1,0 +1,117 @@
+[
+  {
+    "code": "HEIGHT_WEIGHT",
+    "patterns": ["height and weight", "height/weight", "body weight", "stature"]
+  },
+  {
+    "code": "BP",
+    "patterns": ["blood pressure"]
+  },
+  {
+    "code": "VISION",
+    "patterns": ["vision", "visual acuity", "eyesight", "sight"]
+  },
+  {
+    "code": "HEARING",
+    "patterns": ["hearing", "audiometry", "pure tone audiometry"]
+  },
+  {
+    "code": "URINE",
+    "patterns": ["urinalysis", "urine analysis", "urine test", "urine dipstick"]
+  },
+  {
+    "code": "CBC",
+    "patterns": ["cbc", "complete blood count", "full blood count"]
+  },
+  {
+    "code": "CHEST_XRAY",
+    "patterns": ["chest x-ray", "chest xray", "chest radiograph", "cxr"]
+  },
+  {
+    "code": "TB_IGRA",
+    "patterns": [
+      "quantiferon",
+      "igra",
+      "interferon gamma release",
+      "interferon-gamma release",
+      "qft",
+      "t-spot.tb"
+    ]
+  },
+  {
+    "code": "TB_SKIN",
+    "patterns": [
+      "tuberculin skin test",
+      "mantoux test",
+      "ppd test",
+      "tst test"
+    ]
+  },
+  {
+    "code": "HEP_B_TITER",
+    "patterns": [
+      "hepatitis b",
+      "anti-hbs",
+      "hbsab",
+      "hbs antibody",
+      "hbv antibody"
+    ]
+  },
+  {
+    "code": "HEP_A_TITER",
+    "patterns": ["hepatitis a", "anti-hav", "havab", "hav antibody"]
+  },
+  {
+    "code": "MMR_TITER",
+    "patterns": [
+      "mmr titer",
+      "mmr titre",
+      "measles antibody",
+      "mumps antibody",
+      "rubella antibody",
+      "measles mumps rubella"
+    ]
+  },
+  {
+    "code": "VARICELLA_TITER",
+    "patterns": [
+      "varicella titer",
+      "varicella titre",
+      "vzv igg",
+      "chickenpox antibody",
+      "varicella antibody"
+    ]
+  },
+  {
+    "code": "DENTAL",
+    "patterns": [
+      "dental examination",
+      "dental check",
+      "oral examination",
+      "dentist"
+    ]
+  },
+  {
+    "code": "STOOL_OVA",
+    "patterns": [
+      "stool ova",
+      "ova and parasite",
+      "stool parasite",
+      "stool examination",
+      "ova & parasite"
+    ]
+  },
+  {
+    "code": "COLOR_VISION",
+    "patterns": [
+      "color vision",
+      "colour vision",
+      "color blindness",
+      "ishihara"
+    ]
+  },
+  {
+    "code": "SCOLIOSIS_CHECK",
+    "patterns": ["scoliosis screening", "scoliosis", "spinal curvature"]
+  }
+]

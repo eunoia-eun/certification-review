@@ -1,0 +1,29 @@
+{
+  "name": "school-health-cert-helper",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "해외 주재원 자녀 학교 입학용 건강확인서 발급 상담 보조 (내부용)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "data:validate": "tsx src/cli/validate.ts",
+    "school:match": "tsx src/cli/match.ts",
+    "test:detect": "tsx src/core/detectFromText.test.ts"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "tsx": "^4.19.1",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0"
+  }
+}
